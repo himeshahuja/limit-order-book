@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Limit Order Book</title>
+  <rect width="64" height="64" rx="2" fill="#12261A"/>
+  <g fill="#E8DFCB">
+    <rect x="22" y="9" width="33" height="6" rx="1"/><rect x="30" y="17" width="25" height="6" rx="1"/><rect x="38" y="25" width="17" height="4" rx="1"/>
+  </g>
+  <rect x="9" y="30.5" width="46" height="3" fill="#CDEB3B"/>
+  <g fill="#3A6B4A">
+    <rect x="9" y="35" width="19" height="4" rx="1"/><rect x="9" y="41" width="27" height="6" rx="1"/><rect x="9" y="49" width="35" height="6" rx="1"/>
+  </g>
+</svg>

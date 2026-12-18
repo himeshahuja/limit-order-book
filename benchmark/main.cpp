@@ -83,7 +83,7 @@ int main(int argc, char** argv) {
 
     const BenchmarkResult result = run_benchmark(num_orders, /*seed=*/42);
 
-    std::printf("Orders processed : %zu\n", result.order_count);
+    std::printf("Orders processed  : %zu\n", result.order_count);
     std::printf("Elapsed time      : %.2f ms\n", result.elapsed_ms);
     std::printf("Throughput        : %.0f orders/sec\n", result.orders_per_sec);
     std::printf("Trades generated  : %zu\n", result.trades_generated);

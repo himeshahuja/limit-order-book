@@ -159,11 +159,12 @@ Checked against this standard on 2026-12-18.
 
 **Already standard**
 
-- **Build:** C++20 with CMake, tests and a benchmark. This is the non-web case in section 2, so no React app or `deploy.yml` is needed.
+- **Build:** C++20 with CMake, GoogleTest tests and a benchmark. This is the non-web case in section 2, so no React app or `deploy.yml` is needed.
+- **Name:** the README title is Limit Order Book.
+- **Favicon:** `public/favicon.svg`, drawn to section 3, used in the README header.
+- **Demo GIF:** `docs/demo.gif` replays a real build, the GoogleTest run and the benchmark in a terminal set in the design palette (section 4).
+- **README:** Usage (the API) / Implementation (with Benchmark as a `###`) / Development (build and layout), with C++20, CMake and GoogleTest badges.
 
 **To do**
 
-- [ ] **Name:** rename the repo from `LimitOrderBook` to `limit-order-book` and the README title from "Limit Order Book & Matching Engine" to Limit Order Book. GitHub redirects the old URL, but update the link in the portfolio's `src/Portfolio.tsx` and README.
-- [ ] **Favicon:** none. Add `public/favicon.svg` drawn to section 3, for the README header.
-- [ ] **Demo GIF:** none. Record the benchmark or a matching run in a terminal set in the design palette (section 4).
-- [ ] **README:** sections are Design / Layout / Build / Benchmark. Rewrite to Usage (the order book API) / Implementation (Design, with Benchmark as a `###`) / Development (Build and Layout). Swap the React and Vitest badges for C++20 and CMake.
+- [ ] **Name:** rename the GitHub repo from `LimitOrderBook` to `limit-order-book` (Settings → General → Repository name). GitHub redirects the old URL, but update the link in the portfolio's `src/Portfolio.tsx` and README.
